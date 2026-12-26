@@ -21,7 +21,7 @@ def get_all_codenames_words():
     return lines
 
 def fetch_clue_words():
-    with open("cluewords/cluewords.csv") as file:
+    with open("clue-words/cluewords.csv") as file:
         words = [line.split(",")[0].strip().upper()
                  for line in file if float(line.split(",")[1]) == 1.00]
     return words

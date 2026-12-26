@@ -4,7 +4,7 @@ from Game import Game
 import Constants
 from colorama import just_fix_windows_console
 from human import launch_human_spymaster, launch_operative
-from spymaster import launch_machine_1_spymaster
+from spymaster import launch_machine_spymaster
 from setup import setup_game, init_full_clue_set
 from visual import clear_terminal
 
@@ -15,7 +15,7 @@ def main():
     just_fix_windows_console() # Enables ANSI escapes nodes needed for clearing terminal, must run from terminal
 
     # Set Spymaster Based off Config
-    spymaster_fun = launch_human_spymaster if Constants.SPYMASTER == Constants.HUMAN else launch_machine_1_spymaster
+    spymaster_fun = launch_human_spymaster if Constants.SPYMASTER == Constants.HUMAN else launch_machine_spymaster
 
     # Set Random Turn Player to go First
     turn_player = random.choice([Constants.RED_TURN, Constants.BLUE_TURN])

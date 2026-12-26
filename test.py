@@ -4,7 +4,7 @@ import Constants
 from colorama import just_fix_windows_console
 
 from setup import init_full_clue_set
-from spymaster import best_clue_for_two_words, good_calc_2, good_calc_3, launch_machine_1_spymaster
+from spymaster import best_clue_for_two_words, good_calc_2, launch_machine_spymaster
 from visual import clear_terminal
 from human import launch_operative, launch_human_spymaster
 
@@ -15,7 +15,7 @@ def main():
     just_fix_windows_console() # Enables ANSI escapes nodes needed for clearing terminal, must run from terminal
 
     # Set Spymaster Based off Config
-    spymaster_fun = launch_human_spymaster if Constants.SPYMASTER == Constants.HUMAN else launch_machine_1_spymaster
+    spymaster_fun = launch_human_spymaster if Constants.SPYMASTER == Constants.HUMAN else launch_machine_spymaster
 
     # Set Blue to go First
     turn_player = Constants.BLUE_TURN
@@ -46,62 +46,62 @@ def main():
 def print_test_case_results(game_state):
     best_clue = best_clue_for_two_words("CAPITAL", "ENGLAND", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("CAPITAL", "ENGLAND", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("CAPITAL", "ENGLAND", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("ENGLAND", "MASS", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("ENGLAND", "MASS", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("ENGLAND", "MASS", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("HAM", "DUCK", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("HAM", "DUCK", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("HAM", "DUCK", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("BERMUDA", "ENGLAND", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("BERMUDA", "ENGLAND", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("BERMUDA", "ENGLAND", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("GHOST", "BERMUDA", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("GHOST", "BERMUDA", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("GHOST", "BERMUDA", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("GOLD", "CHOCOLATE", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("GOLD", "CHOCOLATE", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("GOLD", "CHOCOLATE", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("GOLD", "PLASTIC", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("GOLD", "PLASTIC", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("GOLD", "PLASTIC", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("CONCERT", "TEACHER", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("CONCERT", "TEACHER", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("CONCERT", "TEACHER", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("BACK", "PIN", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("BACK", "PIN", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("BACK", "PIN", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("OLIVE", "MAPLE", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("OLIVE", "MAPLE", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("OLIVE", "MAPLE", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("PIN", "PLASTIC", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("PIN", "PLASTIC", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("PIN", "PLASTIC", game_state, good_calc_2)
     print(best_clue)
 
     best_clue = best_clue_for_two_words("BACK", "TEACHER", game_state, good_calc_2)
     print(best_clue)
-    best_clue = best_clue_for_two_words("BACK", "TEACHER", game_state, good_calc_3)
+    best_clue = best_clue_for_two_words("BACK", "TEACHER", game_state, good_calc_2)
     print(best_clue)
 
 def create_test_board_1(game_state):
