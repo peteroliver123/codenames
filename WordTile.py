@@ -1,6 +1,10 @@
 import Constants
-class WordTile:
+"""
+This class defines an individual tile of the board which has an English word, a Tile type and a colour for styling
+The status attribute simply tells us whether it has been selected already or not.
+"""
 
+class WordTile:
     def __init__(self, word, tile, color):
         self.word = word
         self.tile = tile
